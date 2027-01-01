@@ -58,7 +58,7 @@ siteUrl: "https://codewithcodora.dev",
       logo: {
   text: "Codora",
     shortMark: "</>",
-      imageUrl: "/Codora Logos/codora-logo.png",
+      imageUrl: "/Codora-Logos/codora-logo.png",
         imageAlt: "Codora",
   },
 
