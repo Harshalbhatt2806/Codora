@@ -48,7 +48,7 @@ export const siteConfig = {
     "Codora helps you go from your first line of code to full-stack development. Explore programming languages through simple theory and quick summaries, discover the frameworks and libraries developers use, and put your skills to work with practical project ideas.Sharpen your problem- solving with a practice section featuring questions from HackerRank, LeetCode and GeeksforGeeks, and track the time you spend learning as you progress. With a smooth, animated design that works on mobile, tablet and desktop, Codora makes learning to code clear and engaging, whether you're a beginner or building on what you already know. Learn.Build.Rise.",
 siteUrl: "https://codewithcodora.dev",
   defaultLocale: "en",
-    // lastUpdated: "2027-01-01",
+     lastUpdated: "2027-01-01",
 
       /**
        * Logo settings.
@@ -58,7 +58,7 @@ siteUrl: "https://codewithcodora.dev",
       logo: {
   text: "Codora",
     shortMark: "</>",
-      imageUrl: "codora logo only transparent bg.png",
+      imageUrl: "/Codora Logos/codora logo only transparent bg.png",
         imageAlt: "Codora",
   },
 
