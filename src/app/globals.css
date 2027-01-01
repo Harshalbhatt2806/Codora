@@ -1,0 +1,205 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 15% -10%, color-mix(in srgb, var(--color-primary) 11%, transparent), transparent 60%),
+      radial-gradient(ellipse 70% 45% at 88% 0%, color-mix(in srgb, var(--color-secondary) 10%, transparent), transparent 60%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.025em;
+  }
+
+  code, pre, kbd {
+    font-family: var(--font-mono);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  button:not(:disabled),
+  a[class*="rounded-"] {
+    transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
+                background-color 180ms ease,
+                border-color 180ms ease,
+                color 180ms ease,
+                box-shadow 180ms ease,
+                opacity 180ms ease;
+  }
+
+  button:not(:disabled):active {
+    transform: scale(0.97);
+  }
+}
+
+/* Subtle editorial dot grid for hero backdrop */
+.bg-hero-grid {
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--color-border) 80%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 28px 28px;
+}
+
+.gradient-text {
+  background: linear-gradient(120deg, var(--color-primary), var(--color-secondary) 60%, var(--color-accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Premium glass-style card matched in light and dark mode */
+.surface-card {
+  background-color: color-mix(in srgb, var(--color-surface) 88%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid color-mix(in srgb, var(--color-border) 92%, transparent);
+  border-radius: 1.125rem;
+  box-shadow: 0 8px 28px -18px rgba(15, 23, 42, 0.22);
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 240ms ease,
+              box-shadow 260ms ease,
+              background-color 240ms ease;
+}
+
+.dark .surface-card {
+  background-color: color-mix(in srgb, var(--color-surface) 80%, transparent);
+  box-shadow: 0 12px 34px -20px rgba(0, 0, 0, 0.65),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.04);
+}
+
+.surface-card-hover:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--color-primary) 58%, var(--color-border));
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--color-primary) 24%, transparent),
+    0 20px 42px -22px color-mix(in srgb, var(--color-primary) 42%, transparent);
+}
+
+/* Glowing accent border button */
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-primary), color-mix(in srgb, var(--color-primary) 72%, var(--color-secondary)));
+  color: var(--color-primary-fg);
+  box-shadow: 0 8px 22px -10px color-mix(in srgb, var(--color-primary) 65%, transparent);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px -10px color-mix(in srgb, var(--color-primary) 78%, transparent);
+}
+
+/* Skeleton shimmer */
+@keyframes skeleton-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton {
+  border-radius: 0.75rem;
+  background: linear-gradient(
+    90deg,
+    var(--color-surface-elevated) 25%,
+    color-mix(in srgb, var(--color-border) 70%, var(--color-surface-elevated)) 50%,
+    var(--color-surface-elevated) 75%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.4s ease-in-out infinite;
+}
+
+/* Roadmap animated progress fill */
+@keyframes pulse-ring {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+.animate-soft-pulse {
+  animation: pulse-ring 2.6s ease-in-out infinite;
+}
+
+/* Calm reading width & rhythm inside long lessons and articles */
+.prose-calm {
+  line-height: 1.78;
+}
+
+/* Safe code scrollbars */
+.code-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.code-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.code-scroll::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--color-muted) 35%, transparent);
+  border-radius: 9999px;
+}
+
+/* Print styles for Cheat Sheets, Lessons & Articles */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #000000 !important;
+  }
+  .surface-card {
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    break-inside: avoid;
+  }
+}
+
+/* Lighter blur on smaller/mobile devices for smooth 60fps */
+@media (max-width: 767px) {
+  .surface-card {
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+  }
+}
+
+/* Full reduced-motion respect */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .surface-card-hover:hover,
+  .btn-primary:hover {
+    transform: none !important;
+  }
+  button:not(:disabled):active {
+    transform: none !important;
+  }
+}
