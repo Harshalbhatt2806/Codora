@@ -792,7 +792,7 @@ console.log(a.balance, "/", b.balance);`,
     readMinutes: 9,
     summary:
       "Understand how B-Tree and hash indexes turn slow full-table scans into millisecond lookups — and the write overhead trade-offs to watch.",
-    diagram: "database-indexing",
+diagram: "db-indexing",
     diagramCaption:
       "A B-Tree routes range and equality queries through balanced shallow pages instead of scanning every row.",
     sections: [
