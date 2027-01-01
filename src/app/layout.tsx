@@ -12,12 +12,11 @@ import { PageTransition } from "@/components/PageTransition";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: {
-    default: `${siteConfig.siteName} — Programming Tutorials & Roadmaps`,
-    template: `%s | ${siteConfig.siteName}`,
-  },
+  title: siteConfig.siteTagline,
   description: siteConfig.siteDescription,
-  metadataBase: new URL(siteConfig.siteUrl),
+  icons: {
+    icon: "/codora-logo.png",
+  },
 };
 
 const themeInitScript = `
