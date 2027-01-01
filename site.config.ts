@@ -58,7 +58,7 @@ siteUrl: "https://codewithcodora.dev",
       logo: {
   text: "Codora",
     shortMark: "</>",
-      imageUrl: "/Codora Logos/codora logo only transparent bg.png",
+      imageUrl: "/codora-logo.png",
         imageAlt: "Codora",
   },
 
@@ -128,7 +128,7 @@ defaultTheme: "dark" as "light" | "dark" | "system",
     footer: {
   summary:
   "Structured programming tutorials, CS articles, library guides, practice sheets, interactive quizzes, and built-in learning timers — stored privately in your browser with zero login required.",
-    copyrightHolder: "Your Site Name",
+    copyrightHolder: "Codora",
       columns: [
         {
           heading: "Learn",
@@ -164,7 +164,7 @@ defaultTheme: "dark" as "light" | "dark" | "system",
 
 /** Contact details */
 contact: {
-  email: "contact@yoursitename.example",
+  email: "bhattharshal2806@gmail.com",
     responseTime: "Within 1–2 business days",
       locationNote: "Online tutorial platform — available worldwide.",
   },
@@ -175,11 +175,11 @@ contact: {
  * or remove any item you do not need.
 //  */
 socialLinks: [
-  { name: "Website", href: "https://yoursitename.example", icon: "globe" },
-  { name: "Code Feed", href: "https://yoursitename.example/courses", icon: "code" },
-  { name: "Articles", href: "https://yoursitename.example/articles", icon: "book" },
-  { name: "Updates", href: "https://yoursitename.example/cheat-sheets", icon: "rss" },
-  { name: "Contact", href: "mailto:contact@yoursitename.example", icon: "mail" },
+   { name: "Website", href: "https://shreestudio.free.je", icon: "globe" },
+  { name: "Linkdin", href: "www.linkedin.com/in/harshal-bhatt-1369a5265", icon: "share" },
+  // { name: "Articles", href: "https://yoursitename.example/articles", icon: "book" },
+  // { name: "Updates", href: "https://yoursitename.example/cheat-sheets", icon: "rss" },
+  { name: "Contact", href: "mailto:bhattharshal2806@gmail.com", icon: "mail" },
 ] satisfies SocialLink[],
 
   /**
