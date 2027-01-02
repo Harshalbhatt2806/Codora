@@ -1,4 +1,5 @@
-# Your Site Name — Programming Tutorial Website
+# Codora — Programming Tutorial Website
+
 
 A complete, animated, responsive programming tutorial website built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, and **GSAP**.
 
