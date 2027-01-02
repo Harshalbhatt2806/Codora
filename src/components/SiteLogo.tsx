@@ -16,7 +16,7 @@ export function SiteLogo({ compact = false }: { compact?: boolean }) {
         />
       ) : (
         <span
-          className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl font-mono text-xs font-semibold shadow-sm transition-transform duration-200 group-hover:scale-105"
+          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl font-mono text-xs font-semibold shadow-sm transition-transform duration-200 group-hover:scale-105"
           style={{
             background: "linear-gradient(135deg, var(--color-primary), var(--color-secondary))",
             color: "var(--color-primary-fg)",
